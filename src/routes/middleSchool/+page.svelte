@@ -15,8 +15,11 @@
 		Samotech's team for middle school students is called the Samotech Cyberquakes (FTC team 27299). The Cyberquakes compete in FTC League W right alongside the Samotech high school team, and even beat them at a league meet when Samotech was still getting their act together earlier in the season! 
 	</p>
 	<p>
-		Cyberquakes are younger and less experienced than Samotech but have access to the same technology and supplies, so theoretically they could beat them in any given year's overall standings. Maybe this will be the year with your child's help.
+		Cyberquakes are younger and less experienced than Samotech but have access to the same technology and supplies, so theoretically they could beat them in any given year's overall standings. Maybe this will be the year, with your child's help!
 	</p>
+	<h3>
+		Recruiting now for a mid-season rookie team that would meet on weekends only, starting in January, 2027. Email or text Coach Chris to find out more: bebuckle@gmail.com or 323-309-6687.
+	</h3>
 	
 	
 	<!--	<p>-->

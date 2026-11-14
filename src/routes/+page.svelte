@@ -36,6 +36,7 @@
 <SplitSection img="images/Hero/robot-spotlight.png" title="" textSide="left" dark>
 	
 	 <h1 style="color:#66DEF0; font-family: Outfit; font-size: 50px; line-height: 1.1em;">Samotech Robotics</h1>
+	
 
 	<h3 style="font-style: italic;" id="programs">Building young innovators in Santa Monica since 2022</h3>
           <p>Unaffiliated with any school, we welcome kids from all over the west side to have fun with robotics and compete on one of 
@@ -48,6 +49,9 @@
 				<li>Summer programs for FTC, CAD, 3d printing, and more!</li>
 			</ul>
 			<p><i>The seasons for FTC and FLL start in September, and we have limited openings in all programs! <b>For more information, please email <span style="color: orange;">Coach Chris at bebuckle@gmail.com</span>. </b></i></p>
+			 <h3 style="color: orange; font-style:italic;">
+		[[Recruiting now for a mid-season team starting in January, 2027. Email or text Coach Chris to find out more: bebuckle@gmail.com or 323-309-6687.]]
+	</h3>
 	</SplitSection>
 	<SplitSection img="images/Hero/Cameron and Brandon tuning camera on main field morning of elims.jpg" title="" textSide="right" dark>
 	
