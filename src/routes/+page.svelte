@@ -50,7 +50,7 @@
 			</ul>
 			<p><i>The seasons for FTC and FLL start in September, and we have limited openings in all programs! <b>For more information, please email <span style="color: orange;">Coach Chris at bebuckle@gmail.com</span>. </b></i></p>
 			 <h3 style="color: orange; font-style:italic;">
-		[[Recruiting now for a mid-season team starting in January, 2027. Email or text Coach Chris to find out more: bebuckle@gmail.com or 323-309-6687.]]
+		[[Recruiting now for a mid-season FTC team starting in January, 2027, as well as Lego to robotics classes for 5th graders looking to do FTC their first year in middle school. Lots going on! And if your kid has a friend or two who are similar age and looking for a similar program, that makes it easier to carve out a little nook of program that would be good four your goals. So don't hestiate to email or text Coach Chris to find out more: bebuckle@gmail.com or 323-309-6687!]]
 	</h3>
 	</SplitSection>
 	<SplitSection img="images/Hero/Cameron and Brandon tuning camera on main field morning of elims.jpg" title="" textSide="right" dark>
